@@ -1,0 +1,77 @@
+export const initialTransactions = [
+  {
+    id: "tx-1",
+    date: "2024-03-01",
+    amount: 5000,
+    category: "Salary",
+    type: "income",
+    description: "March Salary",
+  },
+  {
+    id: "tx-2",
+    date: "2024-03-05",
+    amount: 120,
+    category: "Groceries",
+    type: "expense",
+    description: "Weekly groceries at Walmart",
+  },
+  {
+    id: "tx-3",
+    date: "2024-03-08",
+    amount: 60,
+    category: "Transport",
+    type: "expense",
+    description: "Gas Station",
+  },
+  {
+    id: "tx-4",
+    date: "2024-03-12",
+    amount: 200,
+    category: "Entertainment",
+    type: "expense",
+    description: "Concert tickets",
+  },
+  {
+    id: "tx-5",
+    date: "2024-03-15",
+    amount: 1500,
+    category: "Freelance",
+    type: "income",
+    description: "Web design project side hustle",
+  },
+  {
+    id: "tx-6",
+    date: "2024-03-18",
+    amount: 80,
+    category: "Utilities",
+    type: "expense",
+    description: "Internet Bill",
+  },
+  {
+    id: "tx-7",
+    date: "2024-03-22",
+    amount: 250,
+    category: "Shopping",
+    type: "expense",
+    description: "New Shoes",
+  },
+  {
+    id: "tx-8",
+    date: "2024-03-25",
+    amount: 110,
+    category: "Groceries",
+    type: "expense",
+    description: "Trader Joe's",
+  },
+];
+
+export const categories = [
+  "Salary",
+  "Freelance",
+  "Groceries",
+  "Transport",
+  "Entertainment",
+  "Utilities",
+  "Shopping",
+  "Other"
+];
